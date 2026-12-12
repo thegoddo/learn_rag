@@ -1,0 +1,6 @@
+numpy
+sentence-transformers
+anthropic
+matplotlib
+scikit-learn
+jupyter

@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Secrets (e.g. ANTHROPIC_API_KEY)
+.env
